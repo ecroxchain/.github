@@ -36,11 +36,9 @@ Ecrox Chain powers a growing suite of products and services:
 
 📫 Connect With Us
 
-🌐 Website: [evroxcoin.io](https://evroxcoin.io)  
-📢 Twitter: [@EcroxChain](#)  
-💬 Telegram: [Ecrox Community](#)  
-📰 Medium: [Ecrox Blog](#)  
-📧 Email: info@ecroxchain.com  
+🌐 Offical Website: [ecroxcoin.io](https://ecroxcoin.io)  
+🌐 Blockchain Explorer : [ecroxscan.com](https://ecroxscan.com)  
+📧 Email: info@ecroxcoin.io  
 
 
 
